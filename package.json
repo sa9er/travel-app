@@ -18,10 +18,14 @@
     "@syncfusion/ej2-react-grids": "^32.2.3",
     "@syncfusion/ej2-react-navigations": "^32.2.3",
     "@syncfusion/ej2-react-splitbuttons": "^32.2.3",
+    "@syncfusion/react-buttons": "^32.2.3",
+    "clsx": "^2.1.1",
+    "dayjs": "^1.11.19",
     "isbot": "^5.1.31",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router": "7.12.0"
+    "react-router": "7.12.0",
+    "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
     "@react-router/dev": "7.12.0",
