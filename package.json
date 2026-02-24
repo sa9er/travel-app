@@ -19,6 +19,7 @@
     "@syncfusion/ej2-react-navigations": "^32.2.3",
     "@syncfusion/ej2-react-splitbuttons": "^32.2.3",
     "@syncfusion/react-buttons": "^32.2.3",
+    "appwrite": "^22.0.0",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.19",
     "isbot": "^5.1.31",
